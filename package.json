@@ -1,0 +1,13 @@
+{
+  "name": "shamir-secret-sharing",
+  "version": "1.0.0",
+  "description": "Polynomial secret recovery using Shamir's Secret Sharing scheme",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node main.js"
+  },
+  "keywords": ["cryptography", "secret-sharing", "shamir", "polynomial"],
+  "author": "Abhi2004-cloud",
+  "license": "MIT"
+}
